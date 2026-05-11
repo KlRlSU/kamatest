@@ -6,14 +6,8 @@ import os
 
 app = Flask(__name__)
 
-# =========================
-# LOAD MODEL
-# =========================
 model = load_model('model/tomato_leaf_disease_model.h5')
 
-# =========================
-# CLASS LABELS
-# =========================
 classes = [
     'Bacterial Spot',
     'Early Blight',
@@ -27,9 +21,6 @@ classes = [
     'Healthy'
 ]
 
-# =========================
-# DISEASE INFORMATION
-# =========================
 disease_info = {
 
     'Bacterial Spot': {
@@ -83,9 +74,7 @@ disease_info = {
     }
 }
 
-# =========================
-# HOME PAGE
-# =========================
+
 @app.route('/')
 def home():
     return render_template('index.html')
