@@ -9,7 +9,7 @@ app = Flask(__name__)
 # =========================
 # LOAD MODEL
 # =========================
-model = load_model('model/tomato_leaf_disease_model_fixed.h5')
+model = load_model('model/tomato_leaf_disease_model.h5')
 
 # =========================
 # CLASS LABELS
